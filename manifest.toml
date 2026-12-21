@@ -7,7 +7,7 @@ name = "PairDrop"
 description.en = "Local file sharing in your browser"
 description.fr = "Partage de fichiers locaux dans votre navigateur"
 
-version = "1.11.3~ynh1"
+version = "1.11.5~ynh1"
 
 maintainers = []
 
@@ -45,8 +45,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/schlagmichdoch/PairDrop/archive/refs/tags/v1.11.3.tar.gz"
-        sha256 = "245911fba9f68e50c6b7fd89be15aaacd8fdc7db413a3b1e0e307d348e82f4ba"
+        url = "https://github.com/schlagmichdoch/PairDrop/archive/refs/tags/v1.11.5.tar.gz"
+        sha256 = "03e055a79b9fa42ac84b4777ef7ca0afaf6bb13a60a1faf945c59dc3ea208b57"
         autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
